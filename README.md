@@ -16,6 +16,11 @@ Element dodatkowy do sekcji „Enhancements”: Omówienie problemu niestacjonar
  - BUX
  - DAX
 
+## Wybrane zdażenia, można coś dodać jak bedzie potrzeba:
+ - "Ukraine War": "2022-02-24"
+ -  "Energy Crisis": "2022-08-26"
+ -  "US Tariffs": "2025-04-02"
+
 ## Workflow i przypisanie pracy
 
 ### Data Acquisition & Descriptive Analysis (OLGIERD ZYGMUNT)
